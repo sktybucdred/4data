@@ -1,0 +1,17 @@
+[project]
+name = "zad4-koncerty"
+version = "0.1.0"
+description = "Zadanie 4 - interaktywna wizualizacja rynku koncertów w Polsce (plotly)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.1",
+    "pandas>=3.0.3",
+    "plotly>=6.8.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+    "nbconvert>=7.17.1",
+]
